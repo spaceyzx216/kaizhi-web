@@ -129,14 +129,19 @@ a.client-logo:hover { border-color: #cfcfd4; background: var(--white); transform
 .service-card { display: flex; min-height: 310px; padding: 32px; flex-direction: column; justify-content: space-between; overflow: hidden; border-radius: var(--radius-lg); background: var(--surface); }
 .service-card > p, .service-card > div > p { margin: 0 0 17px; color: var(--muted); font-size: 13px; font-weight: 600; letter-spacing: .03em; }
 .service-card h3 { max-width: 12ch; margin: 0 0 22px; font-size: clamp(27px, 3.2vw, 40px); font-weight: 500; letter-spacing: -.058em; line-height: 1.09; }
-.service-card-featured { position: relative; grid-row: span 2; min-height: 640px; justify-content: flex-start; color: var(--white); background: var(--ink); }
-.service-card-featured > div { position: relative; z-index: 1; max-width: 310px; }
+.service-card-featured { position: relative; grid-row: span 2; min-height: 640px; justify-content: flex-start; color: var(--white); background: #071d48; }
+.service-card-featured > div { position: relative; z-index: 2; max-width: 310px; }
 .service-card-featured > div > p { color: rgba(255,255,255,.65); }
-.service-card-featured img { position: absolute; right: 0; bottom: 0; width: 86%; height: 45%; object-fit: cover; object-position: center; opacity: .69; mix-blend-mode: screen; mask-image: linear-gradient(to top, black 68%, transparent); }
+.service-card-featured img { position: absolute; z-index: 0; right: 0; bottom: 0; width: 100%; height: 60%; object-fit: cover; object-position: center; }
 .service-card-featured .button { margin-top: 24px; }
 .service-card-image { min-height: 310px; padding: 0; }
-.service-card-image img { width: 100%; height: 155px; object-fit: cover; }
-.service-card-image div { padding: 25px 31px 29px; }
+.analysis-visual { position: relative; height: 165px; overflow: hidden; background: #edf4ff; }
+.analysis-visual > img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 55%; }
+.analysis-labels { position: absolute; right: 0; bottom: 0; left: 0; display: grid; grid-template-columns: repeat(5, 1fr); padding: 10px 12px 9px; background: linear-gradient(to top, rgba(5, 34, 92, .92), rgba(10, 53, 135, .7)); }
+.analysis-labels span { min-width: 0; padding: 0 7px; color: rgba(255,255,255,.84); border-right: 1px solid rgba(255,255,255,.25); font-size: 10px; line-height: 1.35; }
+.analysis-labels span:last-child { border-right: 0; }
+.analysis-labels b { display: block; margin-bottom: 2px; color: var(--white); font-size: 11px; font-weight: 700; white-space: nowrap; }
+.service-card-image > div:last-child { padding: 25px 31px 29px; }
 .service-card-image h3 { max-width: 21ch; margin-bottom: 13px; font-size: 25px; }
 
 .insights-section { padding: 0 0 145px; }
@@ -233,8 +238,9 @@ a.client-logo:hover { border-color: #cfcfd4; background: var(--white); transform
   .section-heading h2 { font-size: 36px; }
   .service-card { padding: 25px; border-radius: 22px; }
   .service-card-featured { min-height: 470px; }
+  .service-card-featured img { height: 52%; }
   .service-card-image { padding: 0; }
-  .service-card-image div { padding: 20px 25px 24px; }
+  .service-card-image > div:last-child { padding: 20px 25px 24px; }
   .insight-card h3 { font-size: 19px; }
   .site-footer { padding-right: 14px; padding-left: 14px; }
   .footer-bottom { grid-template-columns: 1fr; }

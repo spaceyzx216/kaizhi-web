@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" role="img" aria-labelledby="title desc">
+  <title id="title">企业知识产权管理优势示意图</title>
+  <desc id="desc">五个蓝色信息卡由箭头连接，展示知识产权管理的优势。</desc>
+  <defs>
+    <linearGradient id="header" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#02b9e2"/>
+      <stop offset="1" stop-color="#00a6d6"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#7187e1"/>
+      <stop offset="1" stop-color="#6976d4"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="10" dy="12" stdDeviation="8" flood-color="#1e2d54" flood-opacity=".30"/>
+    </filter>
+  </defs>
+  <rect width="920" height="330" fill="#fff"/>
+  <g fill="#e6e6e6" opacity=".86">
+    <path d="M177 150h32v-17l34 32-34 32v-17h-32z"/>
+    <path d="M347 150h32v-17l34 32-34 32v-17h-32z"/>
+    <path d="M517 150h32v-17l34 32-34 32v-17h-32z"/>
+    <path d="M687 150h32v-17l34 32-34 32v-17h-32z"/>
+  </g>
+  <g filter="url(#shadow)" font-family="PingFang SC, Microsoft YaHei, sans-serif" text-anchor="middle">
+    <g transform="translate(38 24)">
+      <rect width="130" height="90" fill="url(#header)"/>
+      <rect y="90" width="130" height="200" fill="url(#body)"/>
+      <g fill="#075a87" font-size="21" font-weight="700"><text x="65" y="37">多镇</text><text x="65" y="65">企业</text></g>
+      <g fill="#fff" font-size="27" font-weight="700"><text x="65" y="143">体制</text><text x="65" y="181">机制</text><text x="65" y="219">灵活</text></g>
+    </g>
+    <g transform="translate(208 24)">
+      <rect width="130" height="90" fill="url(#header)"/>
+      <rect y="90" width="130" height="200" fill="url(#body)"/>
+      <g fill="#075a87" font-size="21" font-weight="700"><text x="65" y="37">爱多</text><text x="65" y="65">公司</text></g>
+      <g fill="#fff" font-size="27" font-weight="700"><text x="65" y="143">广告</text><text x="65" y="181">概念</text><text x="65" y="219">炒作</text></g>
+    </g>
+    <g transform="translate(378 24)">
+      <rect width="130" height="90" fill="url(#header)"/>
+      <rect y="90" width="130" height="200" fill="url(#body)"/>
+      <g fill="#075a87" font-size="21" font-weight="700"><text x="65" y="37">格兰仕</text><text x="65" y="65">公司</text></g>
+      <g fill="#fff" font-size="27" font-weight="700"><text x="65" y="143">低成本</text><text x="65" y="181">优势</text><text x="65" y="219">竞争</text></g>
+    </g>
+    <g transform="translate(548 24)">
+      <rect width="130" height="90" fill="url(#header)"/>
+      <rect y="90" width="130" height="200" fill="url(#body)"/>
+      <g fill="#075a87" font-size="21" font-weight="700"><text x="65" y="37">浙江</text><text x="65" y="65">模式</text></g>
+      <g fill="#fff" font-size="27" font-weight="700"><text x="65" y="143">产业</text><text x="65" y="181">集群</text><text x="65" y="219">精细</text><text x="65" y="257">分工</text></g>
+    </g>
+    <g transform="translate(718 24)">
+      <rect width="130" height="90" fill="url(#header)"/>
+      <rect y="90" width="130" height="200" fill="url(#body)"/>
+      <g fill="#075a87" font-size="21" font-weight="700"><text x="65" y="37">华为</text><text x="65" y="65">公司</text></g>
+      <g fill="#fff" font-size="27" font-weight="700"><text x="65" y="143">知识</text><text x="65" y="181">产权</text></g>
+    </g>
+  </g>
+</svg>
